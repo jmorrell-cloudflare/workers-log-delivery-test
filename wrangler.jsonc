@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "workers-log-delivery-test",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-06-01",
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "destinations": ["otlp-logs"],
+    },
+    "traces": {
+      "enabled": true,
+      "destinations": ["otlp-traces"],
+    },
+  },
+}
